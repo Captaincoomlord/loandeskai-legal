@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Loan Desk AI</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 20px; margin-top: 32px; }
+    .meta { color: #666; font-size: 14px; margin-bottom: 24px; }
+    a { color: #0a66c2; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .contact { background: #f6f8fa; padding: 16px; border-radius: 8px; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Loan Desk AI &middot; Effective May 24, 2026</p>
+
+  <p>This Privacy Policy describes how Loan Desk AI ("we," "us," or "our") collects, uses, and protects information when you use our mobile application (the "App"). By using the App you agree to this policy.</p>
+
+  <h2>1. Information We Collect</h2>
+  <ul>
+    <li><strong>Account information:</strong> When you sign up, we collect your email address and, if you sign in with Google, your name and profile photo. Authentication is handled by Clerk.</li>
+    <li><strong>Subscription and purchase data:</strong> When you subscribe to Loan Desk AI Pro, our payments partner RevenueCat receives a non-identifying purchase token from Apple or Google so we can grant access to paid features. We do not receive or store your payment card details.</li>
+    <li><strong>Loan scenario inputs and chat history:</strong> When you ask the AI assistant about a loan scenario, your messages are sent to our API and processed by a third-party large language model provider (OpenAI). Your conversations are stored locally on your device.</li>
+    <li><strong>Device and usage data:</strong> Standard diagnostic information such as app version, device model, and crash reports may be collected to keep the App running reliably.</li>
+  </ul>
+
+  <h2>2. How We Use Your Information</h2>
+  <ul>
+    <li>To provide AI-generated answers to your mortgage loan scenario questions.</li>
+    <li>To create and manage your account and authenticate sign-in.</li>
+    <li>To process and validate your subscription and grant access to paid features.</li>
+    <li>To diagnose problems, monitor performance, and improve the App.</li>
+  </ul>
+
+  <h2>3. How We Share Information</h2>
+  <p>We do not sell your personal information. We share limited information only with service providers who help us operate the App:</p>
+  <ul>
+    <li><strong>Clerk</strong> — authentication and account management.</li>
+    <li><strong>RevenueCat</strong> — subscription management and receipt validation.</li>
+    <li><strong>OpenAI</strong> — to generate AI responses to your prompts.</li>
+    <li><strong>Apple and Google</strong> — to process in-app purchases through their respective stores.</li>
+  </ul>
+  <p>We may also disclose information if required by law or to protect the rights, safety, or property of users or third parties.</p>
+
+  <h2>4. Data Retention</h2>
+  <p>Account information is retained for as long as your account exists. You may request deletion of your account and associated data at any time by emailing us at the address below. Chat history is stored on your device and can be cleared at any time from within the App.</p>
+
+  <h2>5. Your Rights</h2>
+  <p>Depending on where you live, you may have the right to access, correct, delete, or export the personal information we hold about you, and to object to or restrict certain processing. To exercise these rights, contact us at the email below.</p>
+
+  <h2>6. Children</h2>
+  <p>Loan Desk AI is intended for use by licensed mortgage professionals and is not directed to children under 13. We do not knowingly collect information from children under 13.</p>
+
+  <h2>7. Security</h2>
+  <p>We use industry-standard safeguards to protect your data in transit (HTTPS/TLS) and at rest. No system is perfectly secure; you use the App at your own risk.</p>
+
+  <h2>8. International Users</h2>
+  <p>The App is operated from the United States. By using the App, you consent to your information being processed in the United States.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Material changes will be highlighted within the App or by other reasonable means. Continued use of the App after changes take effect constitutes acceptance.</p>
+
+  <h2>10. Disclaimer</h2>
+  <p>Loan Desk AI provides general informational guidance about mortgage loan scenarios and GSE guidelines for use by licensed mortgage professionals. It is not a substitute for the official Fannie Mae or Freddie Mac selling guides, automated underwriting decisions, or independent professional judgment. We make no warranty regarding the accuracy or completeness of AI-generated content.</p>
+
+  <div class="contact">
+    <strong>Contact us</strong><br>
+    Email: <a href="mailto:support@loandeskai.com">support@loandeskai.com</a><br>
+    For account deletion or data requests, please include "Privacy Request" in the subject line.
+  </div>
+</body>
+</html>
