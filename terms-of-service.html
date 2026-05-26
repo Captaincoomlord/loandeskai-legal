@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Loan Desk AI</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      color: #1a1a1a;
+      background: #f8fafc;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0 24px;
+    }
+    .header-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      text-decoration: none;
+      color: #0f172a;
+    }
+    .brand span { color: #2563eb; }
+    .header-nav { font-size: 14px; }
+    .header-nav a { color: #64748b; text-decoration: none; margin-left: 20px; }
+    .header-nav a:hover { color: #2563eb; }
+
+    .hero {
+      background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 100%);
+      padding: 56px 24px 48px;
+      text-align: center;
+      color: #fff;
+    }
+    .hero h1 {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 10px;
+    }
+    .hero p { font-size: 15px; opacity: 0.8; }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    .toc {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+    }
+    .toc h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #64748b;
+      margin-bottom: 14px;
+    }
+    .toc ol {
+      padding-left: 20px;
+      margin: 0;
+    }
+    .toc li { margin-bottom: 6px; }
+    .toc a { color: #2563eb; text-decoration: none; font-size: 14px; }
+    .toc a:hover { text-decoration: underline; }
+
+    .warning-banner {
+      background: #fffbeb;
+      border: 1px solid #fbbf24;
+      border-left: 4px solid #f59e0b;
+      border-radius: 8px;
+      padding: 18px 22px;
+      margin-bottom: 40px;
+      color: #78350f;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .warning-banner strong { display: block; margin-bottom: 4px; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+
+    section {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+    }
+    section h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #f1f5f9;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      background: #eff6ff;
+      color: #2563eb;
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 14px; color: #374151; font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { padding-left: 22px; margin-bottom: 14px; color: #374151; font-size: 15px; }
+    li { margin-bottom: 8px; }
+    a { color: #2563eb; text-decoration: underline; }
+    strong { color: #1e293b; }
+
+    .pricing-grid {
+      display: grid;
+      gap: 12px;
+      margin-top: 4px;
+    }
+    .pricing-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 12px 14px;
+      background: #f8fafc;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+    .pricing-icon {
+      font-size: 18px;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+    .pricing-item strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .pricing-item span { font-size: 14px; color: #64748b; }
+
+    .callout {
+      background: #eff6ff;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 16px 0;
+      color: #1e40af;
+      font-size: 14px;
+    }
+
+    .caps {
+      font-size: 13px;
+      line-height: 1.7;
+      color: #475569;
+      background: #f8fafc;
+      border-radius: 8px;
+      padding: 16px 18px;
+      border: 1px solid #e2e8f0;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 13px;
+    }
+    footer a { color: #94a3b8; text-decoration: underline; margin: 0 8px; }
+    footer a:hover { color: #fff; }
+    .footer-brand {
+      font-size: 18px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 12px;
+      display: block;
+      letter-spacing: -0.3px;
+    }
+    .footer-brand span { color: #60a5fa; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="https://loandeskai.guru" class="brand">LD<span>AI</span></a>
+    <nav class="header-nav">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Terms of Service</h1>
+  <p>Effective date: May 26, 2026 &nbsp;&middot;&nbsp; Loan Desk AI</p>
+</div>
+
+<div class="container">
+
+  <div class="warning-banner">
+    <strong>⚠ Not Professional Advice</strong>
+    Loan Desk AI is an AI-powered information tool. Nothing in the app or these Terms constitutes licensed mortgage, financial, legal, or investment advice. Always verify AI output independently and consult qualified licensed professionals before making or recommending any lending decision.
+  </div>
+
+  <div class="toc">
+    <h2>Table of Contents</h2>
+    <ol>
+      <li><a href="#acceptance">Acceptance of Terms</a></li>
+      <li><a href="#service">Description of Service</a></li>
+      <li><a href="#eligibility">Eligibility</a></li>
+      <li><a href="#accounts">Accounts</a></li>
+      <li><a href="#billing">Subscription, Pricing &amp; Billing</a></li>
+      <li><a href="#advice">Not Professional or Licensed Advice</a></li>
+      <li><a href="#use">Acceptable Use</a></li>
+      <li><a href="#ip">Intellectual Property</a></li>
+      <li><a href="#accuracy">AI Accuracy &amp; Guideline Changes</a></li>
+      <li><a href="#third-party">Third-Party Services</a></li>
+      <li><a href="#disclaimers">Disclaimers</a></li>
+      <li><a href="#liability">Limitation of Liability</a></li>
+      <li><a href="#indemnification">Indemnification</a></li>
+      <li><a href="#governing">Governing Law &amp; Dispute Resolution</a></li>
+      <li><a href="#termination">Termination</a></li>
+      <li><a href="#changes">Changes to the Service</a></li>
+      <li><a href="#entire">Entire Agreement</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <section id="acceptance">
+    <h2><span class="section-num">1</span> Acceptance of Terms</h2>
+    <p>By downloading, installing, or using the Loan Desk AI mobile application or website (collectively, the "Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree, do not use the Service.</p>
+    <p>These Terms constitute a legally binding agreement between you ("User") and Loan Desk AI ("we," "us," or "our"). We reserve the right to modify these Terms at any time. Continued use after changes constitutes acceptance.</p>
+  </section>
+
+  <section id="service">
+    <h2><span class="section-num">2</span> Description of Service</h2>
+    <p>Loan Desk AI provides an AI-powered assistant for mortgage loan originators, brokers, and lenders. The Service analyzes loan scenarios against Fannie Mae and Freddie Mac guidelines, calculates debt-to-income strategies, identifies qualification paths, and provides mortgage rate information for reference purposes.</p>
+  </section>
+
+  <section id="eligibility">
+    <h2><span class="section-num">3</span> Eligibility</h2>
+    <p>You must be at least 18 years old (or the age of majority in your jurisdiction) to use the Service. By using the Service, you represent that you meet this requirement. The Service is intended for use by mortgage industry professionals.</p>
+  </section>
+
+  <section id="accounts">
+    <h2><span class="section-num">4</span> Accounts</h2>
+    <p>You must create an account to access paid features. You are responsible for maintaining the confidentiality of your login credentials and for all activity that occurs under your account. Notify us immediately at <a href="mailto:hello@loandeskai.guru">hello@loandeskai.guru</a> of any unauthorized use.</p>
+    <p>We reserve the right to suspend or terminate accounts that violate these Terms, engage in fraudulent activity, or use the Service in a manner that may harm us or other users.</p>
+  </section>
+
+  <section id="billing">
+    <h2><span class="section-num">5</span> Subscription, Pricing &amp; Billing</h2>
+    <div class="pricing-grid">
+      <div class="pricing-item">
+        <div class="pricing-icon">🎁</div>
+        <div>
+          <strong>Free Trial</strong>
+          <span>New subscribers receive a 7-day free trial. Your subscription begins at the end of the trial period. You will not be charged during the trial.</span>
+        </div>
+      </div>
+      <div class="pricing-item">
+        <div class="pricing-icon">💳</div>
+        <div>
+          <strong>Price</strong>
+          <span>$9.99 USD per month (or local equivalent as displayed at checkout). Prices may change with 30 days' notice.</span>
+        </div>
+      </div>
+      <div class="pricing-item">
+        <div class="pricing-icon">🔄</div>
+        <div>
+          <strong>Auto-Renewal</strong>
+          <span>Subscriptions automatically renew monthly unless cancelled at least 24 hours before the end of the current billing period.</span>
+        </div>
+      </div>
+      <div class="pricing-item">
+        <div class="pricing-icon">❌</div>
+        <div>
+          <strong>Cancellation</strong>
+          <span>Cancel anytime through your App Store or Google Play account settings. Cancellation takes effect at the end of the current paid period; no partial refunds are issued.</span>
+        </div>
+      </div>
+      <div class="pricing-item">
+        <div class="pricing-icon">↩️</div>
+        <div>
+          <strong>Refunds</strong>
+          <span>All purchases are subject to the refund policies of Apple App Store or Google Play. We do not process refunds directly.</span>
+        </div>
+      </div>
+      <div class="pricing-item">
+        <div class="pricing-icon">🏢</div>
+        <div>
+          <strong>Enterprise Plans</strong>
+          <span>Contact <a href="mailto:enterprise@loandeskai.guru">enterprise@loandeskai.guru</a> for team or enterprise pricing.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="advice">
+    <h2><span class="section-num">6</span> Not Professional or Licensed Advice</h2>
+    <div class="warning-banner" style="margin-bottom:0;">
+      <strong>Important Disclaimer</strong>
+      The Service is an informational tool only. AI-generated output may contain errors, omissions, or outdated information. Loan Desk AI is not a licensed mortgage broker, lender, financial advisor, or law firm. Output from the Service does not constitute mortgage advice, financial advice, legal advice, or any other professional advice. You are solely responsible for verifying all information independently and for any decisions made based on Service output. Reliance on AI output without independent verification may result in harm to you or your clients.
+    </div>
+  </section>
+
+  <section id="use">
+    <h2><span class="section-num">7</span> Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Use the Service to engage in any illegal activity or to violate applicable laws.</li>
+      <li>Input personal identifying information of borrowers beyond what is necessary for scenario analysis.</li>
+      <li>Attempt to reverse-engineer, scrape, or extract underlying AI models or data.</li>
+      <li>Resell, sublicense, or redistribute access to the Service without written permission.</li>
+      <li>Use the Service to transmit spam, malware, or harmful content.</li>
+      <li>Circumvent subscription limitations through technical means.</li>
+      <li>Use automated tools to access the Service at a rate that exceeds normal usage.</li>
+    </ul>
+    <p>We reserve the right to terminate accounts that violate these provisions without refund.</p>
+  </section>
+
+  <section id="ip">
+    <h2><span class="section-num">8</span> Intellectual Property</h2>
+    <p>The Service, including all software, design, content, trademarks, and AI system prompts, is owned by Loan Desk AI and protected by copyright and other intellectual property laws. You are granted a limited, non-exclusive, non-transferable license to use the Service for your internal professional purposes during your subscription.</p>
+    <p>You retain ownership of the loan scenario inputs you provide. By submitting input, you grant us a limited license to process it solely to generate your requested response. We do not claim ownership of your data.</p>
+  </section>
+
+  <section id="accuracy">
+    <h2><span class="section-num">9</span> AI Accuracy &amp; Guideline Changes</h2>
+    <p>Fannie Mae and Freddie Mac guidelines change frequently. While we strive to keep the AI system prompt current, we do not guarantee that AI output reflects the most current guidelines, overlays, or agency bulletins. Always cross-reference output against the official Fannie Mae Selling Guide, Freddie Mac Single-Family Seller/Servicer Guide, and applicable lender overlays.</p>
+    <div class="callout">Always verify AI-generated analysis against official source documents before making or recommending any lending decision.</div>
+  </section>
+
+  <section id="third-party">
+    <h2><span class="section-num">10</span> Third-Party Services</h2>
+    <p>The Service integrates with third-party providers including Clerk (authentication), RevenueCat (billing), and OpenAI via Replit (AI processing). Your use of the Service is also subject to their respective terms and policies.</p>
+  </section>
+
+  <section id="disclaimers">
+    <h2><span class="section-num">11</span> Disclaimers</h2>
+    <div class="caps">
+      THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF HARMFUL COMPONENTS. WE DO NOT WARRANT THE ACCURACY, COMPLETENESS, OR TIMELINESS OF ANY INFORMATION PROVIDED.
+    </div>
+  </section>
+
+  <section id="liability">
+    <h2><span class="section-num">12</span> Limitation of Liability</h2>
+    <div class="caps">
+      TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LOAN DESK AI AND ITS OFFICERS, DIRECTORS, EMPLOYEES, AGENTS, AND LICENSORS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, DATA, GOODWILL, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF THE SERVICE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+    </div>
+    <br />
+    <div class="caps">
+      IN NO EVENT SHALL OUR TOTAL LIABILITY TO YOU FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THE SERVICE EXCEED THE GREATER OF (A) THE AMOUNTS YOU PAID TO US IN THE 12 MONTHS PRECEDING THE CLAIM OR (B) $100 USD.
+    </div>
+  </section>
+
+  <section id="indemnification">
+    <h2><span class="section-num">13</span> Indemnification</h2>
+    <p>You agree to defend, indemnify, and hold harmless Loan Desk AI and its affiliates, officers, employees, and agents from any claims, liabilities, damages, and expenses (including reasonable attorneys' fees) arising from your use of the Service, your violation of these Terms, or your violation of any rights of a third party.</p>
+  </section>
+
+  <section id="governing">
+    <h2><span class="section-num">14</span> Governing Law &amp; Dispute Resolution</h2>
+    <p>These Terms shall be governed by the laws of the State of Delaware, United States, without regard to its conflict of law provisions. Any dispute shall be resolved exclusively in the state or federal courts located in Delaware, and you consent to personal jurisdiction there.</p>
+    <p>For any dispute under $10,000, either party may elect binding arbitration under the American Arbitration Association Consumer Arbitration Rules, conducted in English. Class action and class arbitration are waived to the fullest extent permitted by law.</p>
+  </section>
+
+  <section id="termination">
+    <h2><span class="section-num">15</span> Termination</h2>
+    <p>We may terminate or suspend your access to the Service immediately, without prior notice, for conduct that we believe violates these Terms or is harmful to other users, us, third parties, or for any other reason at our sole discretion. Upon termination, your right to use the Service ceases immediately. Sections 6, 11, 12, 13, and 14 survive termination.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="section-num">16</span> Changes to the Service</h2>
+    <p>We reserve the right to modify, suspend, or discontinue the Service (or any part thereof) at any time with or without notice. We will not be liable to you or any third party for any modification, suspension, or discontinuance.</p>
+  </section>
+
+  <section id="entire">
+    <h2><span class="section-num">17</span> Entire Agreement</h2>
+    <p>These Terms, together with our <a href="privacy-policy.html">Privacy Policy</a>, constitute the entire agreement between you and Loan Desk AI regarding the Service and supersede all prior agreements or understandings.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="section-num">18</span> Contact Us</h2>
+    <p>
+      <strong>Loan Desk AI</strong><br />
+      General: <a href="mailto:hello@loandeskai.guru">hello@loandeskai.guru</a><br />
+      Enterprise: <a href="mailto:enterprise@loandeskai.guru">enterprise@loandeskai.guru</a><br />
+      Website: <a href="https://loandeskai.guru">loandeskai.guru</a>
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  <span class="footer-brand">LD<span>AI</span></span>
+  &copy; 2026 Loan Desk AI. All rights reserved.<br /><br />
+  <a href="privacy-policy.html">Privacy Policy</a>
+  <a href="terms-of-service.html">Terms of Service</a>
+  <a href="mailto:hello@loandeskai.guru">hello@loandeskai.guru</a>
+</footer>
+
+</body>
+</html>
